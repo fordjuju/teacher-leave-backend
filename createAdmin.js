@@ -15,7 +15,7 @@ async function createAdmin() {
       admin = new Teacher({
         name: 'System Administrator',
         email: adminEmail,
-        password: '$2a$10$YourHashedPasswordHere', // You'll need to hash a password
+        password: '$2b$10$oTiAuSfO0KUjJ26AfxWUAeoXpQZfydUD1aFtORig6VXTBdlHG.eXe', // Hash a password
         department: 'Administration',
         role: 'admin'
       });

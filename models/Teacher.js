@@ -20,7 +20,7 @@ const TeacherSchema = new mongoose.Schema({
   department: {
     type: String,
     required: true,
-    enum: ['Mathematics', 'Science', 'English', 'History', 'Arts', 'Physical Education', 'Other']
+    enum: ['Mathematics', 'Science', 'English', 'History', 'Arts', 'Physical Education', 'Administration']
   },
   role: {
     type: String,
